@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
-  "totalDirectories": 27,
-  "totalFiles": 147,
+  "totalDirectories": 29,
+  "totalFiles": 176,
   "tree": [
     {
       "name": ".github",
@@ -26,6 +26,12 @@
               "fileType": "config"
             }
           ]
+        },
+        {
+          "name": "copilot-instructions.md",
+          "path": ".github/copilot-instructions.md",
+          "type": "file",
+          "fileType": "doc"
         }
       ]
     },
@@ -109,8 +115,20 @@
       "type": "directory",
       "children": [
         {
+          "name": "options.md",
+          "path": "docs/options.md",
+          "type": "file",
+          "fileType": "doc"
+        },
+        {
           "name": "recovery.md",
           "path": "docs/recovery.md",
+          "type": "file",
+          "fileType": "doc"
+        },
+        {
+          "name": "zen-browser.md",
+          "path": "docs/zen-browser.md",
           "type": "file",
           "fileType": "doc"
         }
@@ -201,6 +219,31 @@
               "fileType": "nix"
             }
           ]
+        }
+      ]
+    },
+    {
+      "name": "lib",
+      "path": "lib",
+      "type": "directory",
+      "children": [
+        {
+          "name": "hyprland-monitors.nix",
+          "path": "lib/hyprland-monitors.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "scan-paths.nix",
+          "path": "lib/scan-paths.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "zen-profile-guard.nix",
+          "path": "lib/zen-profile-guard.nix",
+          "type": "file",
+          "fileType": "nix"
         }
       ]
     },
@@ -300,6 +343,12 @@
               "path": "modules/home-manager/scripts",
               "type": "directory",
               "children": [
+                {
+                  "name": "check-zen-profile.sh",
+                  "path": "modules/home-manager/scripts/check-zen-profile.sh",
+                  "type": "file",
+                  "fileType": "config"
+                },
                 {
                   "name": "listen.sh",
                   "path": "modules/home-manager/scripts/listen.sh",
@@ -435,6 +484,12 @@
               "fileType": "nix"
             },
             {
+              "name": "zen-browser.nix",
+              "path": "modules/home-manager/zen-browser.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "zip2opus.nix",
               "path": "modules/home-manager/zip2opus.nix",
               "type": "file",
@@ -536,6 +591,12 @@
             {
               "name": "container.nix",
               "path": "modules/nixos/container.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "desktop.nix",
+              "path": "modules/nixos/desktop.nix",
               "type": "file",
               "fileType": "nix"
             },
@@ -750,6 +811,12 @@
               "path": "modules/nixvim/options.nix",
               "type": "file",
               "fileType": "nix"
+            },
+            {
+              "name": "theme.nix",
+              "path": "modules/nixvim/theme.nix",
+              "type": "file",
+              "fileType": "nix"
             }
           ]
         },
@@ -922,6 +989,61 @@
               "path": "modules/theme/lib.nix",
               "type": "file",
               "fileType": "nix"
+            },
+            {
+              "name": "palette-type.nix",
+              "path": "modules/theme/palette-type.nix",
+              "type": "file",
+              "fileType": "nix"
+            }
+          ]
+        },
+        {
+          "name": "zen",
+          "path": "modules/zen",
+          "type": "directory",
+          "children": [
+            {
+              "name": "extensions.nix",
+              "path": "modules/zen/extensions.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "manifest.nix",
+              "path": "modules/zen/manifest.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "mods.json",
+              "path": "modules/zen/mods.json",
+              "type": "file",
+              "fileType": "config"
+            },
+            {
+              "name": "profile.nix",
+              "path": "modules/zen/profile.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "reconcile-mods.py",
+              "path": "modules/zen/reconcile-mods.py",
+              "type": "file",
+              "fileType": "other"
+            },
+            {
+              "name": "settings.nix",
+              "path": "modules/zen/settings.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "user-chrome.nix",
+              "path": "modules/zen/user-chrome.nix",
+              "type": "file",
+              "fileType": "nix"
             }
           ]
         },
@@ -1001,6 +1123,18 @@
           "fileType": "nix"
         },
         {
+          "name": "desktop-options.nix",
+          "path": "tests/desktop-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "hyprland-monitors.lua",
+          "path": "tests/hyprland-monitors.lua",
+          "type": "file",
+          "fileType": "other"
+        },
+        {
           "name": "nightly-flow.sh",
           "path": "tests/nightly-flow.sh",
           "type": "file",
@@ -1037,10 +1171,46 @@
           "fileType": "nix"
         },
         {
+          "name": "standalone-home.nix",
+          "path": "tests/standalone-home.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "theme-options.nix",
+          "path": "tests/theme-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
           "name": "without-userns.c",
           "path": "tests/without-userns.c",
           "type": "file",
           "fileType": "other"
+        },
+        {
+          "name": "zen-mods.py",
+          "path": "tests/zen-mods.py",
+          "type": "file",
+          "fileType": "other"
+        },
+        {
+          "name": "zen-options.nix",
+          "path": "tests/zen-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "zen-preferences.json",
+          "path": "tests/zen-preferences.json",
+          "type": "file",
+          "fileType": "config"
+        },
+        {
+          "name": "zen-profile-guard.sh",
+          "path": "tests/zen-profile-guard.sh",
+          "type": "file",
+          "fileType": "config"
         }
       ]
     },
@@ -1049,6 +1219,18 @@
       "path": ".sops.yaml",
       "type": "file",
       "fileType": "config"
+    },
+    {
+      "name": "AGENTS.md",
+      "path": "AGENTS.md",
+      "type": "file",
+      "fileType": "doc"
+    },
+    {
+      "name": "CLAUDE.md",
+      "path": "CLAUDE.md",
+      "type": "file",
+      "fileType": "doc"
     },
     {
       "name": "CONTRIBUTING.md",
@@ -1067,6 +1249,12 @@
       "path": "flake.nix",
       "type": "file",
       "fileType": "nix"
+    },
+    {
+      "name": "GEMINI.md",
+      "path": "GEMINI.md",
+      "type": "file",
+      "fileType": "doc"
     },
     {
       "name": "README.md",
