@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
   "totalDirectories": 29,
-  "totalFiles": 176,
+  "totalFiles": 182,
   "tree": [
     {
       "name": ".github",
@@ -123,6 +123,12 @@
         {
           "name": "recovery.md",
           "path": "docs/recovery.md",
+          "type": "file",
+          "fileType": "doc"
+        },
+        {
+          "name": "tailscale.md",
+          "path": "docs/tailscale.md",
           "type": "file",
           "fileType": "doc"
         },
@@ -942,6 +948,12 @@
               "fileType": "nix"
             },
             {
+              "name": "navidrome.nix",
+              "path": "modules/services/navidrome.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "openrgb.nix",
               "path": "modules/services/openrgb.nix",
               "type": "file",
@@ -962,6 +974,12 @@
             {
               "name": "syncthing.nix",
               "path": "modules/services/syncthing.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "tailscale.nix",
+              "path": "modules/services/tailscale.nix",
               "type": "file",
               "fileType": "nix"
             },
@@ -1135,6 +1153,12 @@
           "fileType": "other"
         },
         {
+          "name": "navidrome-options.nix",
+          "path": "tests/navidrome-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
           "name": "nightly-flow.sh",
           "path": "tests/nightly-flow.sh",
           "type": "file",
@@ -1173,6 +1197,18 @@
         {
           "name": "standalone-home.nix",
           "path": "tests/standalone-home.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "syncthing-options.nix",
+          "path": "tests/syncthing-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "tailscale-options.nix",
+          "path": "tests/tailscale-options.nix",
           "type": "file",
           "fileType": "nix"
         },
