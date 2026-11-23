@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
   "totalDirectories": 30,
-  "totalFiles": 193,
+  "totalFiles": 201,
   "tree": [
     {
       "name": ".github",
@@ -123,6 +123,12 @@
         {
           "name": "options.md",
           "path": "docs/options.md",
+          "type": "file",
+          "fileType": "doc"
+        },
+        {
+          "name": "planner.md",
+          "path": "docs/planner.md",
           "type": "file",
           "fileType": "doc"
         },
@@ -442,6 +448,18 @@
               "fileType": "nix"
             },
             {
+              "name": "pki.nix",
+              "path": "modules/home-manager/pki.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "planner.nix",
+              "path": "modules/home-manager/planner.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "qt.nix",
               "path": "modules/home-manager/qt.nix",
               "type": "file",
@@ -675,6 +693,12 @@
             {
               "name": "pki.nix",
               "path": "modules/nixos/pki.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "planner.nix",
+              "path": "modules/nixos/planner.nix",
               "type": "file",
               "fileType": "nix"
             },
@@ -966,6 +990,12 @@
               "fileType": "nix"
             },
             {
+              "name": "planner.nix",
+              "path": "modules/services/planner.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "playerctl.nix",
               "path": "modules/services/playerctl.nix",
               "type": "file",
@@ -1114,6 +1144,12 @@
               "fileType": "other"
             },
             {
+              "name": "plan.py",
+              "path": "pkgs/scripts/plan.py",
+              "type": "file",
+              "fileType": "other"
+            },
+            {
               "name": "zip2opus.sh",
               "path": "pkgs/scripts/zip2opus.sh",
               "type": "file",
@@ -1236,6 +1272,18 @@
           "path": "tests/nightly-notify.sh",
           "type": "file",
           "fileType": "config"
+        },
+        {
+          "name": "plan.py",
+          "path": "tests/plan.py",
+          "type": "file",
+          "fileType": "other"
+        },
+        {
+          "name": "planner-options.nix",
+          "path": "tests/planner-options.nix",
+          "type": "file",
+          "fileType": "nix"
         },
         {
           "name": "portal-options.nix",
