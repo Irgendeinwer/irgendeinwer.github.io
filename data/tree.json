@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
-  "totalDirectories": 30,
-  "totalFiles": 201,
+  "totalDirectories": 31,
+  "totalFiles": 206,
   "tree": [
     {
       "name": ".github",
@@ -120,6 +120,12 @@
       "path": "docs",
       "type": "directory",
       "children": [
+        {
+          "name": "hermes.md",
+          "path": "docs/hermes.md",
+          "type": "file",
+          "fileType": "doc"
+        },
         {
           "name": "options.md",
           "path": "docs/options.md",
@@ -954,6 +960,12 @@
               "fileType": "nix"
             },
             {
+              "name": "hermes.nix",
+              "path": "modules/services/hermes.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "hotspot.nix",
               "path": "modules/services/hotspot.nix",
               "type": "file",
@@ -968,6 +980,12 @@
             {
               "name": "jellyfin.nix",
               "path": "modules/services/jellyfin.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "matrix.nix",
+              "path": "modules/services/matrix.nix",
               "type": "file",
               "fileType": "nix"
             },
@@ -1178,6 +1196,19 @@
       ]
     },
     {
+      "name": "scripts",
+      "path": "scripts",
+      "type": "directory",
+      "children": [
+        {
+          "name": "provision-hermes-box.sh",
+          "path": "scripts/provision-hermes-box.sh",
+          "type": "file",
+          "fileType": "config"
+        }
+      ]
+    },
+    {
       "name": "secrets",
       "path": "secrets",
       "type": "directory",
@@ -1234,6 +1265,12 @@
         {
           "name": "desktop-options.nix",
           "path": "tests/desktop-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "hermes-options.nix",
+          "path": "tests/hermes-options.nix",
           "type": "file",
           "fileType": "nix"
         },
