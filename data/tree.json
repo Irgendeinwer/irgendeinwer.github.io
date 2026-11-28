@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
   "totalDirectories": 31,
-  "totalFiles": 206,
+  "totalFiles": 209,
   "tree": [
     {
       "name": ".github",
@@ -442,6 +442,12 @@
               "fileType": "nix"
             },
             {
+              "name": "missnix.nix",
+              "path": "modules/home-manager/missnix.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "mpv.nix",
               "path": "modules/home-manager/mpv.nix",
               "type": "file",
@@ -669,6 +675,12 @@
             {
               "name": "lix.nix",
               "path": "modules/nixos/lix.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "missnix.nix",
+              "path": "modules/nixos/missnix.nix",
               "type": "file",
               "fileType": "nix"
             },
@@ -1279,6 +1291,12 @@
           "path": "tests/hyprland-monitors.lua",
           "type": "file",
           "fileType": "other"
+        },
+        {
+          "name": "missnix-options.nix",
+          "path": "tests/missnix-options.nix",
+          "type": "file",
+          "fileType": "nix"
         },
         {
           "name": "navidrome-options.nix",
