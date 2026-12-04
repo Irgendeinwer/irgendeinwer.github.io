@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
   "totalDirectories": 31,
-  "totalFiles": 210,
+  "totalFiles": 209,
   "tree": [
     {
       "name": ".github",
@@ -876,12 +876,6 @@
             {
               "name": "feishin.nix",
               "path": "modules/overlays/feishin.nix",
-              "type": "file",
-              "fileType": "nix"
-            },
-            {
-              "name": "obsidian-electron.nix",
-              "path": "modules/overlays/obsidian-electron.nix",
               "type": "file",
               "fileType": "nix"
             }
