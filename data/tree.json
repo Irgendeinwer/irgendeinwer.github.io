@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
-  "totalDirectories": 31,
-  "totalFiles": 209,
+  "totalDirectories": 34,
+  "totalFiles": 232,
   "tree": [
     {
       "name": ".github",
@@ -78,6 +78,49 @@
           ]
         },
         {
+          "name": "readme",
+          "path": "assets/readme",
+          "type": "directory",
+          "children": [
+            {
+              "name": "header-dark.svg",
+              "path": "assets/readme/header-dark.svg",
+              "type": "file",
+              "fileType": "media"
+            },
+            {
+              "name": "header-light.svg",
+              "path": "assets/readme/header-light.svg",
+              "type": "file",
+              "fileType": "media"
+            },
+            {
+              "name": "hosts-dark.svg",
+              "path": "assets/readme/hosts-dark.svg",
+              "type": "file",
+              "fileType": "media"
+            },
+            {
+              "name": "hosts-light.svg",
+              "path": "assets/readme/hosts-light.svg",
+              "type": "file",
+              "fileType": "media"
+            },
+            {
+              "name": "palette-dark.svg",
+              "path": "assets/readme/palette-dark.svg",
+              "type": "file",
+              "fileType": "media"
+            },
+            {
+              "name": "palette-light.svg",
+              "path": "assets/readme/palette-light.svg",
+              "type": "file",
+              "fileType": "media"
+            }
+          ]
+        },
+        {
           "name": "atmos.wav",
           "path": "assets/atmos.wav",
           "type": "file",
@@ -141,6 +184,12 @@
         {
           "name": "portal.md",
           "path": "docs/portal.md",
+          "type": "file",
+          "fileType": "doc"
+        },
+        {
+          "name": "portals.md",
+          "path": "docs/portals.md",
           "type": "file",
           "fileType": "doc"
         },
@@ -249,6 +298,37 @@
               "fileType": "nix"
             }
           ]
+        },
+        {
+          "name": "portals",
+          "path": "hosts/portals",
+          "type": "directory",
+          "children": [
+            {
+              "name": "configuration.nix",
+              "path": "hosts/portals/configuration.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "disk-config.nix",
+              "path": "hosts/portals/disk-config.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "hardware-configuration.nix",
+              "path": "hosts/portals/hardware-configuration.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "home.nix",
+              "path": "hosts/portals/home.nix",
+              "type": "file",
+              "fileType": "nix"
+            }
+          ]
         }
       ]
     },
@@ -257,6 +337,24 @@
       "path": "lib",
       "type": "directory",
       "children": [
+        {
+          "name": "admin-ssh-keys.nix",
+          "path": "lib/admin-ssh-keys.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "flake-git-ssh.nix",
+          "path": "lib/flake-git-ssh.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "github-known-hosts",
+          "path": "lib/github-known-hosts",
+          "type": "file",
+          "fileType": "other"
+        },
         {
           "name": "hyprland-monitors.nix",
           "path": "lib/hyprland-monitors.nix",
@@ -595,6 +693,12 @@
               "fileType": "nix"
             },
             {
+              "name": "auto-update.nix",
+              "path": "modules/nixos/auto-update.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "base.nix",
               "path": "modules/nixos/base.nix",
               "type": "file",
@@ -721,6 +825,12 @@
               "fileType": "nix"
             },
             {
+              "name": "plasma.nix",
+              "path": "modules/nixos/plasma.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "plymouth.nix",
               "path": "modules/nixos/plymouth.nix",
               "type": "file",
@@ -753,6 +863,12 @@
             {
               "name": "sound.nix",
               "path": "modules/nixos/sound.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
+              "name": "ssh.nix",
+              "path": "modules/nixos/ssh.nix",
               "type": "file",
               "fileType": "nix"
             },
@@ -876,6 +992,19 @@
             {
               "name": "feishin.nix",
               "path": "modules/overlays/feishin.nix",
+              "type": "file",
+              "fileType": "nix"
+            }
+          ]
+        },
+        {
+          "name": "plasma",
+          "path": "modules/plasma",
+          "type": "directory",
+          "children": [
+            {
+              "name": "default.nix",
+              "path": "modules/plasma/default.nix",
               "type": "file",
               "fileType": "nix"
             }
@@ -1254,6 +1383,12 @@
           "path": "secrets/pki.yaml",
           "type": "file",
           "fileType": "config"
+        },
+        {
+          "name": "portals.yaml",
+          "path": "secrets/portals.yaml",
+          "type": "file",
+          "fileType": "config"
         }
       ]
     },
@@ -1262,6 +1397,12 @@
       "path": "tests",
       "type": "directory",
       "children": [
+        {
+          "name": "auto-upgrade-options.nix",
+          "path": "tests/auto-upgrade-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
         {
           "name": "build-server-options.nix",
           "path": "tests/build-server-options.nix",
@@ -1277,6 +1418,12 @@
         {
           "name": "desktop-options.nix",
           "path": "tests/desktop-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "hardening-options.nix",
+          "path": "tests/hardening-options.nix",
           "type": "file",
           "fileType": "nix"
         },
@@ -1341,6 +1488,12 @@
           "fileType": "nix"
         },
         {
+          "name": "plasma-options.nix",
+          "path": "tests/plasma-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
           "name": "portal-options.nix",
           "path": "tests/portal-options.nix",
           "type": "file",
@@ -1361,6 +1514,12 @@
         {
           "name": "remote-builder-options.nix",
           "path": "tests/remote-builder-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "ssh-options.nix",
+          "path": "tests/ssh-options.nix",
           "type": "file",
           "fileType": "nix"
         },
