@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
   "totalDirectories": 34,
-  "totalFiles": 232,
+  "totalFiles": 234,
   "tree": [
     {
       "name": ".github",
@@ -729,6 +729,12 @@
               "fileType": "nix"
             },
             {
+              "name": "dnscrypt.nix",
+              "path": "modules/nixos/dnscrypt.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "factorio.nix",
               "path": "modules/nixos/factorio.nix",
               "type": "file",
@@ -1418,6 +1424,12 @@
         {
           "name": "desktop-options.nix",
           "path": "tests/desktop-options.nix",
+          "type": "file",
+          "fileType": "nix"
+        },
+        {
+          "name": "dns-options.nix",
+          "path": "tests/dns-options.nix",
           "type": "file",
           "fileType": "nix"
         },
