@@ -729,8 +729,8 @@
               "fileType": "nix"
             },
             {
-              "name": "dnscrypt.nix",
-              "path": "modules/nixos/dnscrypt.nix",
+              "name": "dns.nix",
+              "path": "modules/nixos/dns.nix",
               "type": "file",
               "fileType": "nix"
             },
