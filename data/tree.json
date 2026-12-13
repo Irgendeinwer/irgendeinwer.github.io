@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
   "totalDirectories": 34,
-  "totalFiles": 234,
+  "totalFiles": 232,
   "tree": [
     {
       "name": ".github",
@@ -1004,13 +1004,62 @@
           ]
         },
         {
-          "name": "plasma",
-          "path": "modules/plasma",
+          "name": "profiles",
+          "path": "modules/profiles",
           "type": "directory",
           "children": [
             {
-              "name": "default.nix",
-              "path": "modules/plasma/default.nix",
+              "name": "zen",
+              "path": "modules/profiles/zen",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "default.nix",
+                  "path": "modules/profiles/zen/default.nix",
+                  "type": "file",
+                  "fileType": "nix"
+                },
+                {
+                  "name": "extensions.nix",
+                  "path": "modules/profiles/zen/extensions.nix",
+                  "type": "file",
+                  "fileType": "nix"
+                },
+                {
+                  "name": "manifest.nix",
+                  "path": "modules/profiles/zen/manifest.nix",
+                  "type": "file",
+                  "fileType": "nix"
+                },
+                {
+                  "name": "mods.json",
+                  "path": "modules/profiles/zen/mods.json",
+                  "type": "file",
+                  "fileType": "config"
+                },
+                {
+                  "name": "reconcile-mods.py",
+                  "path": "modules/profiles/zen/reconcile-mods.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "settings.nix",
+                  "path": "modules/profiles/zen/settings.nix",
+                  "type": "file",
+                  "fileType": "nix"
+                },
+                {
+                  "name": "user-chrome.nix",
+                  "path": "modules/profiles/zen/user-chrome.nix",
+                  "type": "file",
+                  "fileType": "nix"
+                }
+              ]
+            },
+            {
+              "name": "plasma.nix",
+              "path": "modules/profiles/plasma.nix",
               "type": "file",
               "fileType": "nix"
             }
@@ -1218,55 +1267,6 @@
             {
               "name": "palette-type.nix",
               "path": "modules/theme/palette-type.nix",
-              "type": "file",
-              "fileType": "nix"
-            }
-          ]
-        },
-        {
-          "name": "zen",
-          "path": "modules/zen",
-          "type": "directory",
-          "children": [
-            {
-              "name": "extensions.nix",
-              "path": "modules/zen/extensions.nix",
-              "type": "file",
-              "fileType": "nix"
-            },
-            {
-              "name": "manifest.nix",
-              "path": "modules/zen/manifest.nix",
-              "type": "file",
-              "fileType": "nix"
-            },
-            {
-              "name": "mods.json",
-              "path": "modules/zen/mods.json",
-              "type": "file",
-              "fileType": "config"
-            },
-            {
-              "name": "profile.nix",
-              "path": "modules/zen/profile.nix",
-              "type": "file",
-              "fileType": "nix"
-            },
-            {
-              "name": "reconcile-mods.py",
-              "path": "modules/zen/reconcile-mods.py",
-              "type": "file",
-              "fileType": "other"
-            },
-            {
-              "name": "settings.nix",
-              "path": "modules/zen/settings.nix",
-              "type": "file",
-              "fileType": "nix"
-            },
-            {
-              "name": "user-chrome.nix",
-              "path": "modules/zen/user-chrome.nix",
               "type": "file",
               "fileType": "nix"
             }
@@ -1604,12 +1604,6 @@
       "fileType": "doc"
     },
     {
-      "name": "CLAUDE.md",
-      "path": "CLAUDE.md",
-      "type": "file",
-      "fileType": "doc"
-    },
-    {
       "name": "CONTRIBUTING.md",
       "path": "CONTRIBUTING.md",
       "type": "file",
@@ -1626,12 +1620,6 @@
       "path": "flake.nix",
       "type": "file",
       "fileType": "nix"
-    },
-    {
-      "name": "GEMINI.md",
-      "path": "GEMINI.md",
-      "type": "file",
-      "fileType": "doc"
     },
     {
       "name": "LICENSE",
