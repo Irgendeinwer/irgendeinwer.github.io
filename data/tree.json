@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
-  "totalDirectories": 34,
-  "totalFiles": 232,
+  "totalDirectories": 37,
+  "totalFiles": 237,
   "tree": [
     {
       "name": ".github",
@@ -9,10 +9,49 @@
       "type": "directory",
       "children": [
         {
+          "name": "actions",
+          "path": ".github/actions",
+          "type": "directory",
+          "children": [
+            {
+              "name": "setup-deploy-keys",
+              "path": ".github/actions/setup-deploy-keys",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "action.yml",
+                  "path": ".github/actions/setup-deploy-keys/action.yml",
+                  "type": "file",
+                  "fileType": "config"
+                }
+              ]
+            },
+            {
+              "name": "verify-flake",
+              "path": ".github/actions/verify-flake",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "action.yml",
+                  "path": ".github/actions/verify-flake/action.yml",
+                  "type": "file",
+                  "fileType": "config"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "workflows",
           "path": ".github/workflows",
           "type": "directory",
           "children": [
+            {
+              "name": "lint.yml",
+              "path": ".github/workflows/lint.yml",
+              "type": "file",
+              "fileType": "config"
+            },
             {
               "name": "nix-test.yml",
               "path": ".github/workflows/nix-test.yml",
@@ -32,6 +71,12 @@
           "path": ".github/copilot-instructions.md",
           "type": "file",
           "fileType": "doc"
+        },
+        {
+          "name": "dependabot.yml",
+          "path": ".github/dependabot.yml",
+          "type": "file",
+          "fileType": "config"
         }
       ]
     },
@@ -510,6 +555,12 @@
               "fileType": "nix"
             },
             {
+              "name": "gh.nix",
+              "path": "modules/home-manager/gh.nix",
+              "type": "file",
+              "fileType": "nix"
+            },
+            {
               "name": "git.nix",
               "path": "modules/home-manager/git.nix",
               "type": "file",
@@ -683,12 +734,6 @@
             {
               "name": "android.nix",
               "path": "modules/nixos/android.nix",
-              "type": "file",
-              "fileType": "nix"
-            },
-            {
-              "name": "arkSurvivalEvolved.nix",
-              "path": "modules/nixos/arkSurvivalEvolved.nix",
               "type": "file",
               "fileType": "nix"
             },
@@ -1632,6 +1677,12 @@
       "path": "README.md",
       "type": "file",
       "fileType": "doc"
+    },
+    {
+      "name": "statix.toml",
+      "path": "statix.toml",
+      "type": "file",
+      "fileType": "config"
     }
   ]
 }
