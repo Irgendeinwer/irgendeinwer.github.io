@@ -1,7 +1,7 @@
 {
   "repoName": "NixOS-Dotfiles",
-  "totalDirectories": 37,
-  "totalFiles": 237,
+  "totalDirectories": 42,
+  "totalFiles": 283,
   "tree": [
     {
       "name": ".github",
@@ -441,6 +441,96 @@
                   "type": "directory",
                   "children": [
                     {
+                      "name": "hyprlock-agenda.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-agenda.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-capslock.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-capslock.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-cover-warm.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-cover-warm.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-cover.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-cover.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-cpu.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-cpu.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-disk.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-disk.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-mem.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-mem.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-musicextra.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-musicextra.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-nixuptime.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-nixuptime.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-status.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-status.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-sub.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-sub.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-title.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-title.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-topleft.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-topleft.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "hyprlock-topright.sh",
+                      "path": "modules/home-manager/hypr/scripts/hyprlock-topright.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
+                      "name": "mpvpaper-autopause.sh",
+                      "path": "modules/home-manager/hypr/scripts/mpvpaper-autopause.sh",
+                      "type": "file",
+                      "fileType": "config"
+                    },
+                    {
                       "name": "power-menu.sh",
                       "path": "modules/home-manager/hypr/scripts/power-menu.sh",
                       "type": "file",
@@ -467,6 +557,12 @@
                   "fileType": "nix"
                 },
                 {
+                  "name": "hyprland.lua",
+                  "path": "modules/home-manager/hypr/hyprland.lua",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
                   "name": "hyprland.nix",
                   "path": "modules/home-manager/hypr/hyprland.nix",
                   "type": "file",
@@ -485,10 +581,29 @@
                   "fileType": "nix"
                 },
                 {
+                  "name": "swayosd.css",
+                  "path": "modules/home-manager/hypr/swayosd.css",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
                   "name": "wallpaper.nix",
                   "path": "modules/home-manager/hypr/wallpaper.nix",
                   "type": "file",
                   "fileType": "nix"
+                }
+              ]
+            },
+            {
+              "name": "pipewire",
+              "path": "modules/home-manager/pipewire",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "99-hesuvi.conf",
+                  "path": "modules/home-manager/pipewire/99-hesuvi.conf",
+                  "type": "file",
+                  "fileType": "other"
                 }
               ]
             },
@@ -519,6 +634,12 @@
                 {
                   "name": "check-zen-profile.sh",
                   "path": "modules/home-manager/scripts/check-zen-profile.sh",
+                  "type": "file",
+                  "fileType": "config"
+                },
+                {
+                  "name": "dankcal-settings-sync.sh",
+                  "path": "modules/home-manager/scripts/dankcal-settings-sync.sh",
                   "type": "file",
                   "fileType": "config"
                 }
@@ -1116,6 +1237,111 @@
           "type": "directory",
           "children": [
             {
+              "name": "nftables",
+              "path": "modules/services/nftables",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "zapret-and-quic.nft",
+                  "path": "modules/services/nftables/zapret-and-quic.nft",
+                  "type": "file",
+                  "fileType": "other"
+                }
+              ]
+            },
+            {
+              "name": "portal",
+              "path": "modules/services/portal",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "icons",
+                  "path": "modules/services/portal/icons",
+                  "type": "directory",
+                  "children": [
+                    {
+                      "name": "bot.svg",
+                      "path": "modules/services/portal/icons/bot.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "calendar.svg",
+                      "path": "modules/services/portal/icons/calendar.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "chat.svg",
+                      "path": "modules/services/portal/icons/chat.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "code.svg",
+                      "path": "modules/services/portal/icons/code.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "globe.svg",
+                      "path": "modules/services/portal/icons/globe.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "music.svg",
+                      "path": "modules/services/portal/icons/music.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "nix-snowflake.paths.svg",
+                      "path": "modules/services/portal/icons/nix-snowflake.paths.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "package.svg",
+                      "path": "modules/services/portal/icons/package.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "sync.svg",
+                      "path": "modules/services/portal/icons/sync.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    },
+                    {
+                      "name": "tasks.svg",
+                      "path": "modules/services/portal/icons/tasks.svg",
+                      "type": "file",
+                      "fileType": "media"
+                    }
+                  ]
+                },
+                {
+                  "name": "favicon.svg",
+                  "path": "modules/services/portal/favicon.svg",
+                  "type": "file",
+                  "fileType": "media"
+                },
+                {
+                  "name": "index.html",
+                  "path": "modules/services/portal/index.html",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "style.css",
+                  "path": "modules/services/portal/style.css",
+                  "type": "file",
+                  "fileType": "other"
+                }
+              ]
+            },
+            {
               "name": "scripts",
               "path": "modules/services/scripts",
               "type": "directory",
@@ -1151,6 +1377,12 @@
                   "fileType": "config"
                 },
                 {
+                  "name": "nightly-run.sh",
+                  "path": "modules/services/scripts/nightly-run.sh",
+                  "type": "file",
+                  "fileType": "config"
+                },
+                {
                   "name": "nightly-signals.sh",
                   "path": "modules/services/scripts/nightly-signals.sh",
                   "type": "file",
@@ -1173,6 +1405,12 @@
                   "path": "modules/services/scripts/portal-status.py",
                   "type": "file",
                   "fileType": "other"
+                },
+                {
+                  "name": "start-hotspot.sh",
+                  "path": "modules/services/scripts/start-hotspot.sh",
+                  "type": "file",
+                  "fileType": "config"
                 }
               ]
             },
@@ -1336,6 +1574,85 @@
           "type": "directory",
           "children": [
             {
+              "name": "plan",
+              "path": "pkgs/scripts/plan",
+              "type": "directory",
+              "children": [
+                {
+                  "name": "__init__.py",
+                  "path": "pkgs/scripts/plan/__init__.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "__main__.py",
+                  "path": "pkgs/scripts/plan/__main__.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "cli.py",
+                  "path": "pkgs/scripts/plan/cli.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "config.py",
+                  "path": "pkgs/scripts/plan/config.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "daemon.py",
+                  "path": "pkgs/scripts/plan/daemon.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "desktop.py",
+                  "path": "pkgs/scripts/plan/desktop.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "ics.py",
+                  "path": "pkgs/scripts/plan/ics.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "parser.py",
+                  "path": "pkgs/scripts/plan/parser.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "planner.py",
+                  "path": "pkgs/scripts/plan/planner.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "rofi.py",
+                  "path": "pkgs/scripts/plan/rofi.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "store.py",
+                  "path": "pkgs/scripts/plan/store.py",
+                  "type": "file",
+                  "fileType": "other"
+                },
+                {
+                  "name": "sync.py",
+                  "path": "pkgs/scripts/plan/sync.py",
+                  "type": "file",
+                  "fileType": "other"
+                }
+              ]
+            },
+            {
               "name": "default.nix",
               "path": "pkgs/scripts/default.nix",
               "type": "file",
@@ -1350,12 +1667,6 @@
             {
               "name": "lrclib-upload.py",
               "path": "pkgs/scripts/lrclib-upload.py",
-              "type": "file",
-              "fileType": "other"
-            },
-            {
-              "name": "plan.py",
-              "path": "pkgs/scripts/plan.py",
               "type": "file",
               "fileType": "other"
             },
